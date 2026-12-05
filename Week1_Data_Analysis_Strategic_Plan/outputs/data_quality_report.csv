@@ -1,0 +1,14 @@
+quality_check,result
+rows_received,120
+missing_cells_before_cleaning,0
+duplicate_full_rows,0
+duplicate_order_ids,0
+invalid_dates,0
+invalid_or_missing_quantities,0
+invalid_or_missing_unit_prices,0
+blank_order_ids,0
+blank_product_names,0
+rows_after_cleaning,120
+rows_removed,0
+missing_cells_after_cleaning,0
+duplicate_order_ids_after_cleaning,0
