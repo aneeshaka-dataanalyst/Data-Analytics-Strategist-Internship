@@ -1,0 +1,11 @@
+Metric,Value
+Original row count,1067371
+Exact duplicate rows removed,34335
+Rows after duplicate removal,1033036
+Missing descriptions,4275
+Missing customer IDs,235151
+Cancelled invoice records,19104
+Negative quantity records,22496
+Zero price records,6014
+Negative price records,5
+Missing invoice dates,0
