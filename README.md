@@ -1,48 +1,124 @@
-# 📊 Data Analytics Strategist Internship – Week 1
+# 📊 Data Analytics Strategist Internship
 
-## 🎯 Project: Comprehensive Data Analytics Strategic Plan
+Welcome to my **Data Analytics Strategist Virtual Internship** repository!
 
-Welcome to my Week 1 internship project! This repository demonstrates my understanding of data analytics strategy and the practical application of Python for data cleaning, analysis, KPI development, and visualization.
+This repository documents my weekly internship assignments, practical Python projects, data analysis workflows, reports, and project outputs. Each week focuses on developing practical skills in data analytics, data preparation, problem-solving, and business decision-making.
 
-## 🚀 Project Objectives
+## 🎯 Internship Objectives
 
-- 📌 Understand how data analytics supports business decision-making.
-- 🔍 Identify business challenges and opportunities for data-driven improvement.
-- 📈 Establish measurable Key Performance Indicators (KPIs).
-- 🐍 Demonstrate data cleaning, validation, analysis, and visualization using Python.
-- 🔐 Apply data governance and data quality principles.
+- Develop practical data analytics and problem-solving skills.
+- Understand business requirements and analytical strategies.
+- Collect, inspect, clean, and prepare datasets.
+- Apply Python libraries for data analysis and visualisation.
+- Generate meaningful insights from real-world datasets.
+- Document project workflows and findings professionally.
 
-## 📁 Repository Contents
+## 📁 Repository Structure
 
-| File / Folder | Description |
-|---|---|
-| 📄 `Week_1_Data_Analytics_Strategic_Plan.docx` | Original Week 1 strategic plan |
-| 📄 `Week_1_Data_Analytics_Strategic_Plan_Revised.docx` | Revised report with additional evidence and practical examples |
-| 🐍 `analytics_demo.py` | Original Python demonstration |
-| 🐍 `analytics_demo_revised.py` | Expanded Python analytics workflow |
-| 📂 `outputs/` | Generated datasets, summaries, quality report, KPIs, and chart |
+```text
+Data-Analytics-Strategist-Internship/
+│
+├── README.md
+│
+├── Week_1_Data_Analytics_Strategic_Plan.docx
+├── analytics_demo.py
+│
+└── Week_2_Data_Collection_Cleaning/
+    ├── README.md
+    ├── data/
+    │   ├── raw/
+    │   └── processed/
+    │
+    ├── scripts/
+    │   ├── data_inspection.py
+    │   ├── data_quality_analysis.py
+    │   ├── data_cleaning.py
+    │   └── analytics_summary.py
+    │
+    ├── outputs/
+    │   ├── data_quality_report.csv
+    │   ├── monthly_revenue_summary.csv
+    │   ├── top_10_products.csv
+    │   ├── country_revenue_summary.csv
+    │   ├── revenue_outlier_report.csv
+    │   ├── monthly_revenue.png
+    │   └── top_10_products.png
+    │
+    └── Week_2_Data_Collection_and_Cleaning_Framework_Report.docx
+```
 
-## ⚙️ Revised Python Analytics Workflow
+*The folder structure above represents the intended project organisation. Some data files may be stored locally rather than committed to GitHub.*
 
-The revised Python script demonstrates an end-to-end analytics process using synthetic sales transaction data.
+## 📅 Weekly Projects
 
-### Workflow Steps
+### ✅ Week 1 – Data Analytics Strategic Plan
 
-1. 🗂️ Generate sample sales data.
-2. ✅ Validate the dataset structure.
-3. 🔎 Check missing values and duplicate records.
-4. 🧹 Clean and prepare the data.
-5. 💰 Calculate revenue.
-6. 📊 Summarize monthly revenue and product performance.
-7. 🎯 Calculate key performance indicators (KPIs).
-8. 📤 Export CSV reports and a revenue visualization.
+**Objective:** Develop a strategic plan for using data analytics to support business decision-making.
 
-## 📈 Generated Output Files
+**Key activities:**
+- Understanding business objectives and analytical requirements.
+- Identifying data sources and data governance needs.
+- Planning data collection and preparation.
+- Defining key performance indicators (KPIs).
+- Developing an implementation strategy.
+- Demonstrating basic retail sales analysis using Python.
 
-The `outputs/` folder contains seven generated files:
+**Technologies:** Python, Pandas, NumPy, Matplotlib.
 
-| Output File | Description |
-|---|---|
-| `sample_sales_data.csv` | 🗂️ Generated sample sales transactions |
-| `cleaned_sales_data.csv` | 🧹 Cleaned transaction dataset |
-| `monthly_revenue_summary.csv` | 📅 Monthly
+**Deliverables:**
+- `Week_1_Data_Analytics_Strategic_Plan.docx`
+- `analytics_demo.py`
+
+### ✅ Week 2 – Design a Data Collection and Cleaning Framework
+
+**Objective:** Develop a structured framework for collecting, inspecting, cleaning, and preparing data for analysis.
+
+**Dataset:** UCI Online Retail II dataset.
+
+**Key activities:**
+- Extracting and combining data from two Excel worksheets.
+- Inspecting data types, missing values, and duplicate records.
+- Identifying cancellations, returns, and unusual price values.
+- Cleaning and standardising transaction data.
+- Creating data quality flags and reports.
+- Performing sales analysis and IQR-based outlier detection.
+
+**Technologies:** Python, Pandas, NumPy, OpenPyXL, Matplotlib.
+
+**Key results:**
+- Original records: 1,067,371
+- Exact duplicate rows removed: 34,335
+- Records after duplicate removal: 1,033,036
+- Eligible sales records: 1,007,913
+- Total analysed revenue: 20,476,260.45
+
+**Deliverables:** Python scripts, cleaned dataset, quality reports, analysis outputs, visualisations, and a Word project report.
+
+## 🛠️ Tools and Technologies
+
+- **Python** – Programming and automation.
+- **Pandas** – Data manipulation and analysis.
+- **NumPy** – Numerical operations.
+- **OpenPyXL** – Excel workbook processing.
+- **Matplotlib** – Data visualisation.
+- **Microsoft Word** – Project documentation.
+- **GitHub** – Version control and project portfolio.
+
+## 📌 Learning Outcomes
+
+Through these projects, I am developing skills in:
+
+- Data collection and extraction.
+- Data cleaning and preprocessing.
+- Data quality assessment.
+- Exploratory data analysis.
+- Business-focused analytical thinking.
+- Python programming.
+- Data visualisation and reporting.
+- Project documentation and version control.
+
+## 👩‍💻 About This Repository
+
+This repository serves as a record of my learning journey and practical work during the Data Analytics Strategist Internship. It will be updated as I complete additional weekly assignments.
+
+**Thank you for visiting my repository!** ⭐
