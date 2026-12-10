@@ -8,7 +8,6 @@ The analysis uses Python libraries such as Pandas, NumPy, Matplotlib, and Seabor
 ## 📁 Dataset Information
 - **Dataset:** Online Retail II
 - **Source:** UCI Machine Learning Repository
-- **DOI:** https://doi.org/10.24432/C5CG69
 - **Original records:** 1,067,371
 - **Records after duplicate removal:** 1,033,036
 - **Eligible sales records:** 1,007,913
