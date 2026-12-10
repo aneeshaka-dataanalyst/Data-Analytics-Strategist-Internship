@@ -1,0 +1,10 @@
+Variable,Data_Type,Unique_Values,Missing_Values
+Invoice,str,53628,0
+StockCode,str,5304,0
+Description,str,5655,4275
+Quantity,int64,1057,0
+InvoiceDate,datetime64[us],47635,0
+Price,float64,2807,0
+Customer ID,float64,5942,235151
+Country,str,43,0
+Line_Total,float64,8806,0

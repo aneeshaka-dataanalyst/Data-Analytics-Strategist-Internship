@@ -1,0 +1,14 @@
+EDA_Metric,Result
+Total dataset records,1033036
+Eligible sales records,1007913
+Total revenue (GBP),20476260.45
+Unique customers,5878
+Unique countries,43
+Unique products,4916
+Average revenue per invoice (GBP),510.92
+Top revenue country,United Kingdom
+Top country revenue (GBP),17410196.12
+Top customer ID,18102.0
+Top customer revenue (GBP),580987.04
+Peak revenue month,2011-11
+Peak monthly revenue (GBP),1503866.78

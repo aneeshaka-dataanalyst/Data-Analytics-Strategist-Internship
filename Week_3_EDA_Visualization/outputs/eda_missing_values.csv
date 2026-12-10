@@ -1,0 +1,16 @@
+Column,Missing_Values
+Invoice,0
+StockCode,0
+Description,4275
+Quantity,0
+InvoiceDate,0
+Price,0
+Customer ID,235151
+Country,0
+Missing_Description,0
+Missing_Customer_ID,0
+Cancelled_Invoice,0
+Negative_Quantity,0
+Zero_Price,0
+Negative_Price,0
+Line_Total,0
